@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Luna Clinic | Aesthetics and dermatology in the right light">Luna Clinic | Estetik ve Dermatoloji, doğru ışıkta</title>
+  <meta name="description" content="Işığı, havası ve sıcaklığı bakımına göre ayarlanan akıllı estetik ve dermatoloji kliniği. 3D gez, seansını takip et, randevu al." data-en-content="A smart aesthetics and dermatology clinic where light, air and temperature adapt to your care. Tour it in 3D, track sessions and book.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luna Clinic">
+  <meta property="og:title" content="Luna Clinic | Estetik ve Dermatoloji, doğru ışıkta" data-en-content="Luna Clinic | Aesthetics and dermatology in the right light">
+  <meta property="og:description" content="Işığı, havası ve sıcaklığı bakımına göre ayarlanan akıllı estetik ve dermatoloji kliniği. 3D gez, seansını takip et, randevu al." data-en-content="A smart aesthetics and dermatology clinic where light, air and temperature adapt to your care. Tour it in 3D, track sessions and book.">
+  <meta property="og:image:alt" content="Luna Clinic: üç katlı estetik ve dermatoloji kliniğinin 3D kesiti">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FAF6F2">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/img/klinik-gunduz-mobil.webp" media="(max-width: 1023px)" fetchpriority="high">
+  <link rel="stylesheet" href="/css/style.css">
+  <!-- Three.js CDN'den gelir; tarayıcı yalnızca 3D sahne açılınca indirir -->
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Luna Clinic","description":"Öğrenci projesi: akıllı bir estetik ve dermatoloji kliniği için hazırlanmış örnek site. Gerçek bir sağlık kuruluşu değildir.","medicalSpecialty":"Dermatology","address":{"@type":"PostalAddress","addressLocality":"Alanya","addressRegion":"Antalya","addressCountry":"TR"},"openingHours":"Mo-Sa 09:00-18:00","availableLanguage":["tr","en"]}</script>
+</head>
+<body>
+  <a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+  <luna-header></luna-header>
+  <main id="icerik">
+    <!-- Giriş: dokunulabilir 3D klinik -->
+    <section class="kahraman koyu" data-hava="gunduz">
+      <div class="sahne" id="sahne">
+        <picture><source media="(min-width: 1024px)" srcset="/img/klinik-gunduz.webp"><img src="/img/klinik-gunduz-mobil.webp" width="900" height="900" fetchpriority="high" alt="Gündüz ışığında üç katlı estetik ve dermatoloji kliniğinin 3D kesiti" data-en-alt="3D cutaway of a three-storey aesthetics and dermatology clinic in daylight"></picture>
+        <button type="button" class="dugme beyaz sahne-ac" id="sahne-ac" data-en="Open the 3D clinic">3D kliniği aç</button>
+      </div>
+      <div class="kahraman-kat"><div class="sarmal"><div class="kahraman-yazi">
+        <h1 data-en="See your skin in the right light.">Cildine doğru ışıkta bak.</h1>
+        <p data-en="At Luna Clinic, the light, air and temperature of each room adapt to your care.">Luna Clinic’te her odanın ışığı, havası ve sıcaklığı bakımına göre ayarlanır.</p>
+        <div class="dugmeler"><a class="dugme" href="/iletisim.html" data-en="Book a visit">Randevu al</a><a class="dugme ikincil" href="/etkilesim.html" data-en="Tour in 3D">Kliniği 3D gez</a></div>
+        <div class="secenekler" role="group" aria-label="Ambiyansı değiştir" data-en-aria-label="Change the ambience">
+          <button type="button" class="secenek" data-senaryo="analiz" data-en="Skin analysis">Cilt Analiz Modu</button>
+          <button type="button" class="secenek" data-senaryo="lazer" data-en="Laser session">Lazer Seansı</button>
+          <button type="button" class="secenek" data-senaryo="spa" data-en="Spa and relax">Spa ve Rahatlama</button>
+          <button type="button" class="secenek" data-senaryo="uvc" data-en="UV-C sterilisation">UV-C Sterilizasyon</button>
+        </div>
+        <label class="onay"><input type="checkbox" class="anahtar" role="switch" id="hava"><span data-en="Daylight">Gündüz ışığı</span></label>
+      </div></div></div>
+    </section>
+
+
+    <section class="bolum acik" id="hizmetler">
+      <div class="sarmal izgara ikili ust-hiza">
+        <div class="m5"><h2 data-en="What would you like to start with?">Hangi bakımla başlayalım?</h2>
+          <p class="soluk" style="margin-top:12px" data-en="If you are not sure, start with a skin analysis; the doctor plans the rest with you.">Emin değilsen cilt analiziyle başla, gerisini hekimle birlikte planlarsın.</p>
+          <div style="margin-top:28px"><img class="alet-gorsel" src="/img/analiz.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Cilt analiz odası: halka analiz cihazı, ekran ve LED muayene ışığı" data-en-alt="Skin analysis room: ring analyser, screen and LED exam light"></div></div>
+        <div class="m7"><ul class="satirlar bolum-liste">
+          <li><a href="/iletisim.html?bakim=analiz"><span><h3 data-en="Skin analysis">Cilt Analizi</h3><p class="soluk" data-en="We look at hydration, oil balance and tone on the screen together.">Cildinin nemini, yağ dengesini ve tonunu ekranda birlikte inceleriz.</p></span><span class="tutar" data-en="1,000 TL">1.000 TL</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+          <li><a href="/iletisim.html?bakim=lazer"><span><h3 data-en="Laser care">Lazer Bakım</h3><p class="soluk" data-en="Hair removal and skin renewal with a cooled head, in a private room.">Epilasyon ve cilt yenileme, soğutmalı başlıkla ayrı odada.</p></span><span class="tutar" data-en="2,000 TL">2.000 TL</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+          <li><a href="/iletisim.html?bakim=medikal"><span><h3 data-en="Medical facial">Medikal Cilt Bakımı</h3><p class="soluk" data-en="Deep cleansing, a gentle peel and hydration.">Derin temizlik, nazik peeling ve nem.</p></span><span class="tutar" data-en="3,500 TL">3.500 TL</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+          <li><a href="/iletisim.html?bakim=serum"><span><h3 data-en="Anti-aging and serum">Anti-Aging ve Serum</h3><p class="soluk" data-en="Intensive care with serums kept in the cold chain.">Soğuk zincirde saklanan serumlarla yoğun bakım.</p></span><span class="tutar" data-en="4,500 TL">4.500 TL</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a></li>
+        </ul>
+        <p class="soluk kucuk" style="margin-top:14px" data-en="Single-session prices, approximate market estimates.">Tek seans fiyatlarıdır, yaklaşık piyasa tahminidir.</p>
+        <a class="dugme ikincil" href="/hizmetler.html" style="margin-top:20px" data-en="Packages and calculator">Paketler ve hesaplayıcı</a></div>
+      </div>
+    </section>
+
+    <!-- Aynı oda, dört ışık: js/anasayfa.js görseli değiştirir -->
+    <section class="bolum">
+      <div class="sarmal izgara ikili">
+        <div class="m7"><div class="isik-oda" id="isik-oda">
+          <img src="/img/isik-dogal.webp" width="1200" height="750" loading="lazy" decoding="async" data-oda="dogal" class="gorunur" aria-hidden="false" alt="Bakım odası, Doğal Analiz Işığı modunda" data-en-alt="Treatment room in Natural analysis light mode">
+          <img src="/img/isik-spa.webp" width="1200" height="750" loading="lazy" decoding="async" data-oda="spa" aria-hidden="true" alt="Bakım odası, Rahatlatıcı Spa modunda" data-en-alt="Treatment room in Relaxing spa mode">
+          <img src="/img/isik-lazer.webp" width="1200" height="750" loading="lazy" decoding="async" data-oda="lazer" aria-hidden="true" alt="Bakım odası, Lazer Güvenlik modunda" data-en-alt="Treatment room in Laser safety mode">
+          <img src="/img/isik-uvc.webp" width="1200" height="750" loading="lazy" decoding="async" data-oda="uvc" aria-hidden="true" alt="Bakım odası, UV-C Sterilizasyon modunda" data-en-alt="Treatment room in UV-C sterilisation mode">
+        </div></div>
+        <div class="m5"><h2 data-en="One room, four lights">Aynı oda, dört ışık</h2>
+          <div class="secenekler" style="margin-top:24px" role="group" aria-label="Işık modu" data-en-aria-label="Light mode">
+            <button type="button" class="secenek" data-isik="dogal" aria-pressed="true" data-en="Natural">Doğal</button><button type="button" class="secenek" data-isik="spa" aria-pressed="false" data-en="Spa">Spa</button><button type="button" class="secenek" data-isik="lazer" aria-pressed="false" data-en="Laser">Lazer</button><button type="button" class="secenek" data-isik="uvc" aria-pressed="false" data-en="UV-C">UV-C</button>
+          </div>
+          <div class="isik-yazi" aria-live="polite">
+            <div data-aciklama="dogal"><h3 data-en="Natural analysis light">Doğal Analiz Işığı</h3><p class="soluk" style="margin-top:6px" data-en="Cool white shows colours as they are; skin analysis happens in this light.">Soğuk beyaz ışık renkleri olduğu gibi gösterir; cilt analizi bu ışıkta yapılır.</p></div>
+            <div data-aciklama="spa" hidden><h3 data-en="Relaxing spa">Rahatlatıcı Spa</h3><p class="soluk" style="margin-top:6px" data-en="A warm champagne tone that softens the room before and after your care.">Sıcak şampanya tonu. Bakımdan önce ve sonra odayı yumuşatır.</p></div>
+            <div data-aciklama="lazer" hidden><h3 data-en="Laser safety">Lazer Güvenlik</h3><p class="soluk" style="margin-top:6px" data-en="The light dims, the curtain closes and the warning lamp above the door turns on.">Işık kısılır, perde kapanır, kapının üstündeki uyarı lambası yanar.</p></div>
+            <div data-aciklama="uvc" hidden><h3 data-en="UV-C sterilisation">UV-C Sterilizasyon</h3><p class="soluk" style="margin-top:6px" data-en="Runs only while the room is empty. When it ends, the room is ready for the next session.">Yalnızca oda boşken çalışır. Bitince oda sonraki seansa hazırdır.</p></div>
+          </div>
+          <a class="dugme ikincil" href="/etkilesim.html#lazer2" style="margin-top:12px" data-en="Set the light in 3D">Işığı 3D’de ayarla</a></div>
+      </div>
+    </section>
+
+    <section class="bolum koyu">
+      <div class="sarmal">
+        <div class="bolum-bas"><h2 data-en="Your session day">Seans günün</h2></div>
+        <ol class="izgara satirlar adimlar">
+          <li class="m4"><span class="fiyat" aria-hidden="true">1</span><h3 data-en="Scan your code">Kodunu okut</h3><p class="soluk" data-en="The kiosk at the entrance finds your session from the QR code.">Girişteki kiosk, QR kodundan seansını bulur.</p></li>
+          <li class="m4"><span class="fiyat" aria-hidden="true">2</span><h3 data-en="Rest in the lounge">Lounge’da dinlen</h3><p class="soluk" data-en="The screen shows your number and the estimated wait.">Ekran numaranı ve tahmini bekleme süresini gösterir.</p></li>
+          <li class="m4"><span class="fiyat" aria-hidden="true">3</span><h3 data-en="Your room is ready">Odan hazır</h3><p class="soluk" data-en="The light, curtain and chair are set before you walk in.">Işık, perde ve koltuk sen girmeden ayarlanır.</p></li>
+        </ol>
+        <a class="dugme" href="/etkilesim.html#seans" style="margin-top:36px" data-en="Try session tracking">Seans takibini dene</a>
+      </div>
+    </section>
+
+    <section class="bolum acik">
+      <div class="sarmal izgara ikili">
+        <div class="m7 sagda"><img class="alet-gorsel" src="/img/soguk.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Serum odası: ışıklı soğuk zincir dolabı ve ürün rafları" data-en-alt="Serum room: lit cold chain fridge and product shelves"></div>
+        <div class="m5"><h2 data-en="Hygiene you can check">Gözünle görebildiğin hijyen</h2>
+          <ul class="satirlar">
+            <li><h3 data-en="Clean air">Temiz hava</h3><p class="soluk" data-en="The HEPA fan speeds up when humidity or CO₂ rises.">Nem ya da CO₂ yükselince HEPA fanı hızlanır.</p></li>
+            <li><h3 data-en="Cold chain">Soğuk zincir</h3><p class="soluk" data-en="Serums are kept at 2–8 °C; an open door raises an alarm.">Serumlar 2–8 °C’de durur, kapı açık kalırsa alarm verir.</p></li>
+            <li><h3 data-en="Water leaks">Su kaçağı</h3><p class="soluk" data-en="If a sensor gets wet, the main valve closes.">Sensör ıslanırsa ana vana kapanır.</p></li>
+          </ul>
+          <a class="dugme ikincil" href="/etkilesim.html#soguk" data-en="Test the fridge alarm">Dolap alarmını dene</a></div>
+      </div>
+    </section>
+    <section class="bolum">
+      <div class="sarmal izgara ikili">
+        <div class="m7"><img class="alet-gorsel" src="/img/teras.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Çatı terası: güneş panelleri, batarya ve oturma köşesi" data-en-alt="Roof terrace: solar panels, battery and seating"></div>
+        <div class="m5"><h2 data-en="Solar by day, battery by night">Gündüz güneş, gece batarya</h2>
+          <p class="soluk" style="margin-top:16px" data-en="The roof panels feed the clinic and fill the battery. If the internet goes down, the lights and the cold chain alarm keep running on the local network, with a UPS behind them.">Çatıdaki paneller kliniği besler, artanı bataryaya doldurur. İnternet kesilirse ışıklar ve soğuk zincir alarmı yerel ağda, UPS desteğiyle çalışmayı sürdürür.</p>
+          <a class="dugme ikincil" href="/etkilesim.html#enerji" data-en="Watch the energy">Enerjiyi izle</a></div>
+      </div>
+    </section>
+    <section class="bolum acik" id="gizlilik">
+      <div class="sarmal izgara ikili ust-hiza">
+        <div class="m5"><h2 data-en="Your skin data stays with you">Cilt verin sende kalır</h2>
+          <p class="soluk" style="margin-top:12px" data-en="Designed with the Turkish data protection law (KVKK) in mind.">KVKK ilkeleri düşünülerek tasarlandı.</p></div>
+        <ul class="m7 satirlar" style="margin-top:0">
+          <li><h3 data-en="Local processing">Yerel işleme</h3><p class="soluk" data-en="Analysis images are processed on the server in the clinic, not in the cloud.">Analiz görüntüleri buluta gitmez, klinikteki sunucuda işlenir.</p></li>
+            <li><h3 data-en="With your consent">Açık rızanla</h3><p class="soluk" data-en="No image is taken or stored unless you agree.">Sen onaylamadan görüntü alınmaz ve saklanmaz.</p></li>
+            <li><h3 data-en="Deleted when you ask">İstediğinde silinir</h3><p class="soluk" data-en="You can ask to see or delete your record.">Kaydını görmek ya da sildirmek isteyebilirsin.</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <luna-footer></luna-footer>
+  <script type="module" src="/js/bilesenler.js"></script>
+  <script type="module" src="/js/anasayfa.js"></script>
+</body>
+</html>

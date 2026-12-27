@@ -22,7 +22,7 @@ HTML5, CSS3 ve JavaScript (ES6+), Three.js
 git clone https://github.com/hilalesma/luna-clinic.git
 ```
 
-Klasörü VS Code ile aç, Live Server'ı başlat ve `localhost:5500/etkilesim.html` adresine git.
+Klasörü VS Code ile aç, Live Server'ı başlat ve `localhost:5500` adresine git.
 
 ## Yardım alınan araçlar
 
