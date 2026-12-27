@@ -1,0 +1,12 @@
+# Luna Clinic
+
+> Luna Clinic, akıllı bir estetik ve dermatoloji kliniği için hazırlanmış Türkçe ve İngilizce bir öğrenci projesidir. Gerçek bir sağlık kuruluşu değildir; iletişim bilgileri, danışan, seans ve randevu saatleri örnektir. Fiyatlar yaklaşık piyasa tahminidir. Site sağlık tavsiyesi vermez.
+
+Örnek bina üç katlıdır: zemin kat (giriş, check-in kiosku, resepsiyon, VIP lounge, sensörlü WC), 1. kat (cilt analiz odası, iki lazer ve bakım odası, spa odası, hazırlık), 2. kat ve çatı (dermatolog odası, serum ve soğuk zincir odası, güneş panelli teras). Bina Three.js geometrileriyle çizilir ve tarayıcıda yönetilir.
+
+## Sayfalar
+
+- [Ana Sayfa](https://luna-clinic-gamma.vercel.app/): 3D klinik, beş soruluk cilt testi (eğlence amaçlı), bakımlar, dört ışık modu, seans günü, spa odası, hijyen, veri gizliliği
+- [3D Klinik Turu](https://luna-clinic-gamma.vercel.app/etkilesim.html): kat ve oda seçimi, cihaz kontrolü, seans takibi, senaryolar, canlı enerji, hava ve ağ paneli
+- [Hizmetler ve Fiyatlar](https://luna-clinic-gamma.vercel.app/hizmetler.html): dört bakımın yaklaşık fiyatı, paketler, seans hesaplayıcı
+- [Randevu ve İletişim](https://luna-clinic-gamma.vercel.app/iletisim.html): bakım, gün ve saat seçimi, iletişim bilgileri, Alanya / Antalya
