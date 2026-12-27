@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Booking and Contact | Luna Clinic">Randevu ve İletişim | Luna Clinic</title>
+  <meta name="description" content="Bakımını, gününü ve boş saati seç, randevu isteğini gönder. Luna Clinic, Alanya / Antalya." data-en-content="Choose your care, a day and a free time, then send your booking request. Luna Clinic, Alanya / Antalya.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luna Clinic">
+  <meta property="og:title" content="Randevu ve İletişim | Luna Clinic" data-en-content="Booking and Contact | Luna Clinic">
+  <meta property="og:description" content="Bakımını, gününü ve boş saati seç, randevu isteğini gönder. Luna Clinic, Alanya / Antalya." data-en-content="Choose your care, a day and a free time, then send your booking request. Luna Clinic, Alanya / Antalya.">
+  <meta property="og:image:alt" content="Luna Clinic: üç katlı estetik ve dermatoloji kliniğinin 3D kesiti">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FAF6F2">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Randevu ve İletişim | Luna Clinic","inLanguage":["tr","en"]}</script>
+</head>
+<body>
+  <a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+  <luna-header></luna-header>
+  <main id="icerik">
+    <section class="bolum">
+      <div class="sarmal">
+        <div class="bolum-bas"><h1 data-en="Pick the time that suits you.">Sana uyan saati seç.</h1>
+          <p data-en="Choose your care, a day and a time. Times crossed out are full.">Bakımını, günü ve saati işaretle. Üstü çizili saatler dolu.</p></div>
+        <div class="izgara">
+          <form class="m7" id="form" novalidate>
+            <fieldset class="grup"><legend data-en="Care">Bakım</legend><div class="secimler cift">
+              <label class="secim"><input type="radio" name="bakim" value="analiz" checked><span><b data-en="Skin analysis">Cilt Analizi</b></span></label>
+              <label class="secim"><input type="radio" name="bakim" value="lazer"><span><b data-en="Laser care">Lazer Bakım</b></span></label>
+              <label class="secim"><input type="radio" name="bakim" value="medikal"><span><b data-en="Medical facial">Medikal Cilt Bakımı</b></span></label>
+              <label class="secim"><input type="radio" name="bakim" value="serum"><span><b data-en="Anti-aging and serum">Anti-Aging ve Serum</b></span></label>
+            </div></fieldset>
+            <fieldset class="grup"><legend data-en="Day">Gün</legend><div class="secimler gun" id="gunler"></div></fieldset>
+            <fieldset class="grup" id="saat-grup" aria-describedby="h-saat"><legend data-en="Time">Saat</legend><div class="secimler saat" id="saatler"></div><p class="hata" id="h-saat"></p></fieldset>
+            <div class="form-izgara">
+              <div class="alan"><label for="ad" data-en="Full name">Ad soyad</label><input id="ad" name="ad" autocomplete="name" required aria-describedby="h-ad"><p class="hata" id="h-ad"></p></div>
+              <div class="alan"><label for="eposta" data-en="Email">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email" required aria-describedby="h-eposta"><p class="hata" id="h-eposta"></p></div>
+              <div class="alan"><label for="telefon" data-en="Phone (optional)">Telefon (isteğe bağlı)</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" aria-describedby="h-telefon"><p class="hata" id="h-telefon"></p></div>
+              <div class="alan"><label for="gelis" data-en="Your visit">Gelişin</label><select id="gelis" name="gelis"><option value="ilk" data-en="First visit">İlk kez geliyorum</option><option value="kontrol" data-en="Follow-up">Kontrole geliyorum</option></select></div>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+              <div class="tam"><p class="soluk kucuk" data-en="Please do not write health or skin information here; you will talk about it with the doctor.">Sağlık ve cilt bilgini buraya yazma, onu hekimle konuşursun.</p>
+                <label class="onay"><input type="checkbox" name="onay" required aria-describedby="h-onay"><span data-en="You may contact me about this booking.">Randevu için bana ulaşılmasını kabul ediyorum.</span></label><p class="hata" id="h-onay"></p></div>
+              <div class="tam"><button class="dugme" type="submit" data-en="Request the booking">Randevu iste</button>
+                <p class="soluk kucuk" style="margin-top:14px" data-en="This is a student project and no real appointment is made. The form is sent to the project owner by email through Formspree.">Bu bir öğrenci projesidir, gerçek randevu oluşturulmaz. Form, Formspree ile proje sahibinin e-postasına gider.</p></div>
+            </div>
+          </form>
+          <div class="m5 yan">
+            <div class="kart koyu ozet"><h2 style="font:var(--h3)" data-en="Your booking">Randevun</h2>
+              <dl style="margin-top:16px"><div><dt class="soluk kucuk" data-en="Care">Bakım</dt><dd id="ozet-bakim">Cilt Analizi</dd></div><div><dt class="soluk kucuk" data-en="Day">Gün</dt><dd id="ozet-gun">&nbsp;</dd></div><div><dt class="soluk kucuk" data-en="Time">Saat</dt><dd id="ozet-saat">Saat seç</dd></div></dl></div>
+            <p id="sonuc" role="status" tabindex="-1"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bolum acik" id="iletisim">
+      <div class="sarmal izgara ikili ust-hiza">
+        <div class="m5"><h2 data-en="Reach us">Bize ulaş</h2>
+          <address style="font-style:normal"><dl style="display:grid;gap:18px;margin-top:20px">
+            <div><dt class="soluk kucuk" data-en="Location">Konum</dt><dd>Alanya / Antalya, <span data-en="Türkiye">Türkiye</span></dd></div>
+            <div><dt class="soluk kucuk" data-en="Email">E-posta</dt><dd><a href="mailto:randevu@lunaclinic.example" style="display:inline-flex;align-items:center;min-height:44px">randevu@lunaclinic.example</a></dd></div>
+            <div><dt class="soluk kucuk" data-en="Opening hours">Çalışma saatleri</dt><dd data-en="Monday–Saturday, 09:00–18:00">Pazartesi–Cumartesi, 09.00–18.00</dd></div>
+          </dl></address>
+          <p class="acil" data-en="In an emergency, call 112 instead of booking.">Acil durumda randevu alma, 112’yi ara.</p></div>
+        <div class="m7"><svg viewBox="0 0 400 210" role="img" aria-label="Antalya kıyısında Alanya’nın yerini gösteren sade harita" data-en-aria-label="Simple map showing Alanya on the Antalya coast" style="width:100%;border-radius:var(--kose-kart);background:var(--ikincil-hover)">
+              <path d="M0 0H400V196C372 190 352 172 330 158 306 150 292 140 268 128 240 118 214 104 186 92 160 78 132 74 112 82 96 92 92 116 84 140 74 160 40 172 0 168Z" fill="#E9CFC8"/>
+              <path d="M0 168C40 172 74 160 84 140 92 116 96 92 112 82 132 74 160 78 186 92 214 104 240 118 268 128 292 140 306 150 330 158 352 172 372 190 400 196" fill="none" stroke="var(--cerceve)" stroke-width="2"/>
+              <circle cx="122" cy="76" r="5" fill="var(--kahve)"/><text x="132" y="66" fill="var(--kahve)" font-family="Figtree" font-size="16">Antalya</text>
+              <circle cx="292" cy="140" r="16" fill="var(--gul)" opacity=".3"/><circle cx="292" cy="140" r="8" fill="var(--gul)"/><text x="306" y="132" fill="var(--kahve)" font-family="Figtree" font-size="16" font-weight="600">Alanya</text>
+              <text x="120" y="176" fill="var(--gri)" font-family="Figtree" font-size="15" data-en="Mediterranean">Akdeniz</text>
+            </svg></div>
+      </div>
+    </section>
+  </main>
+  <luna-footer></luna-footer>
+  <script type="module" src="/js/bilesenler.js"></script>
+  <script type="module" src="/js/iletisim.js"></script>
+</body>
+</html>
