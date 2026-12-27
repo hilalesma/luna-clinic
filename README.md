@@ -15,6 +15,10 @@ HTML5, CSS3 ve JavaScript (ES6+), Three.js
 - `js/klinik-durumu.js`: odalar, cihazlar, ışık modları, seans takibi, enerji ve ağ hesabı
 - `js/klinik-3d.js`, `js/sahne.js`: Three.js ile çizilen üç katlı 3D klinik ve kamera
 - `etkilesim.html`, `js/panel.js`: 3D klinik turu ve kontrol paneli
+- `index.html`, `js/anasayfa.js`: ana sayfa, 3D önizleme, ışık modları ve spa odası
+- `js/test.js`, `js/profiller.js`: beş soruluk cilt testi ve kişiye göre oda önerisi
+- `hizmetler.html`, `js/hizmetler.js`: bakımlar, seans paketleri ve fiyat hesaplayıcı
+- `iletisim.html`, `js/iletisim.js`: randevu ve iletişim formu, Formspree ile gönderim
 
 ## Çalıştırma
 

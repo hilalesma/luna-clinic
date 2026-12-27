@@ -47,6 +47,20 @@
       </div></div></div>
     </section>
 
+    <!-- Cilt testi: sorular ve sonuç js/test.js'te üretilir -->
+    <section class="bolum test-bolum" id="test">
+      <div class="test-ay" id="test-ay" aria-hidden="true"></div>
+      <div class="sarmal izgara ikili">
+        <div class="m4"><h2 data-en="What does your skin need?">Cildin neye ihtiyaç duyuyor?</h2>
+          <p style="margin-top:12px" data-en="Answer five quick questions and we will suggest a treatment and prepare your room in 3D.">Beş kısa soruyu yanıtla, sana uygun bakımı önerelim ve odanı 3D’de hazırlayalım.</p>
+          <p class="soluk kucuk" style="margin-top:12px" data-en="Your answers stay on this page and are not saved.">Yanıtların bu sayfada kalır, kaydedilmez.</p></div>
+        <div class="m8 test-kart" id="cilt-testi">
+          <div class="test-ust"><div class="test-cubuk" role="progressbar" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-label="Test ilerlemesi" data-en-aria-label="Quiz progress"><span></span></div><span id="test-sayi" aria-hidden="true">1/5</span></div>
+          <div class="test-ic"></div>
+          <div class="test-alt"><button type="button" class="dugme ikincil kucuk-d" id="test-geri" disabled data-en="Back">Geri</button><button type="button" class="dugme ikincil kucuk-d" id="test-yeniden" disabled>Testi Yeniden Başlat</button></div>
+        </div>
+      </div>
+    </section>
 
     <section class="bolum acik" id="hizmetler">
       <div class="sarmal izgara ikili ust-hiza">
@@ -142,5 +156,6 @@
   <luna-footer></luna-footer>
   <script type="module" src="/js/bilesenler.js"></script>
   <script type="module" src="/js/anasayfa.js"></script>
+  <script type="module" src="/js/test.js"></script>
 </body>
 </html>
