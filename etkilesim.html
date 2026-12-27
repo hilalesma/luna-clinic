@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="3D Clinic Tour | Luna Clinic">3D Klinik Turu | Luna Clinic</title>
+  <meta name="description" content="Üç katlı estetik kliniğini 3D gez: ışık modlarını, lazer odalarını, seans takibini, havayı ve enerjiyi dokunarak yönet." data-en-content="Tour a three-storey aesthetics clinic in 3D: control light modes, laser rooms, session tracking, air and energy by touch.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luna Clinic">
+  <meta property="og:title" content="3D Klinik Turu | Luna Clinic" data-en-content="3D Clinic Tour | Luna Clinic">
+  <meta property="og:description" content="Üç katlı estetik kliniğini 3D gez: ışık modlarını, lazer odalarını, seans takibini, havayı ve enerjiyi dokunarak yönet." data-en-content="Tour a three-storey aesthetics clinic in 3D: control light modes, laser rooms, session tracking, air and energy by touch.">
+  <meta property="og:image:alt" content="Luna Clinic: üç katlı estetik ve dermatoloji kliniğinin 3D kesiti">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FAF6F2">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <!-- Three.js CDN'den gelir; tarayıcı yalnızca 3D sahne açılınca indirir -->
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Luna Clinic 3D Klinik Turu","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":["tr","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}}</script>
+</head>
+<body>
+  <a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+  <luna-header></luna-header>
+  <main id="icerik">
+    <h1 class="gizli" data-en="3D clinic tour: control the smart clinic yourself">3D klinik turu: akıllı kliniği kendin yönet</h1>
+    <!-- 3D klinik ve üstünde yüzen, js/panel.js'in ürettiği cam kontrol paneli -->
+    <div class="tur">
+      <div class="sahne" id="sahne">
+        <img src="/img/klinik-gunduz-mobil.webp" width="900" height="900" fetchpriority="high" alt="Gündüz ışığında üç katlı estetik ve dermatoloji kliniğinin 3D kesiti" data-en-alt="3D cutaway of a three-storey aesthetics and dermatology clinic in daylight">
+        <button type="button" class="dugme sahne-ac" id="sahne-ac" data-en="Open the 3D clinic">3D kliniği aç</button>
+        <div class="kat-cubugu"><div class="secenekler" id="katlar" role="group" aria-label="Katlar" data-en-aria-label="Floors"></div></div>
+      </div>
+      <section class="panel" id="panel" tabindex="0" aria-label="Kontrol paneli" data-en-aria-label="Control panel"></section>
+    </div>
+
+    <section class="bolum acik">
+      <div class="sarmal">
+        <div class="bolum-bas"><h2 data-en="What is on each floor?">Hangi katta ne var?</h2>
+          <p data-en="Every floor is reachable by lift, and the entrance has a ramp.">Bütün katlara asansörle çıkılır, girişte rampa vardır.</p></div>
+        <ul class="izgara satirlar">
+          <li class="t6 m4"><h3 data-en="Ground floor">Zemin kat</h3><p data-en="Check-in kiosk, front desk, VIP lounge and the sensor WC.">Check-in kiosku, resepsiyon, VIP lounge ve sensörlü WC.</p></li>
+          <li class="t6 m4"><h3 data-en="1st floor">1. kat</h3><p data-en="Skin analysis room, two laser and care rooms, spa room, instrument prep.">Cilt analiz odası, iki lazer ve bakım odası, spa odası, alet hazırlığı.</p></li>
+          <li class="t6 m4"><h3 data-en="2nd floor and roof">2. kat ve çatı</h3><p data-en="Dermatologist’s office, serum and cold chain room, solar terrace.">Dermatolog odası, serum ve soğuk zincir odası, güneş panelli teras.</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="bolum">
+      <div class="sarmal"><div class="kart acik-kart izgara ikili">
+        <div class="m8"><h2 data-en="Which room is right for you?">Hangi oda sana göre?</h2>
+          <p class="soluk" style="margin-top:8px" data-en="Take the five-question skin quiz and your room opens here with its own light.">Beş soruluk cilt testini çöz, odan burada kendi ışığıyla açılsın.</p></div>
+        <div class="m4"><a class="dugme" href="/#test" data-en="Take the quiz">Teste başla</a></div>
+      </div></div>
+    </section>
+    <section class="bolum acik">
+      <div class="sarmal izgara ikili">
+        <div class="m8"><h2 data-en="Shall we get your room ready?">Odanı hazırlayalım mı?</h2>
+          <p class="soluk" style="margin-top:12px" data-en="Pick your care, day and time.">Bakımını, gününü ve saatini seç.</p></div>
+        <div class="m4"><a class="dugme" href="/iletisim.html" data-en="Book a visit">Randevu al</a></div>
+      </div>
+    </section>
+  </main>
+  <luna-footer></luna-footer>
+  <script type="module" src="/js/bilesenler.js"></script>
+  <script type="module" src="/js/panel.js"></script>
+</body>
+</html>
