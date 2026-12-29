@@ -41,7 +41,8 @@ class LunaHeader extends HTMLElement {
       document.querySelectorAll('main, luna-footer').forEach((el) => { el.inert = acik; });
     };
     dugme.addEventListener('click', () => ayarla(dugme.getAttribute('aria-expanded') !== 'true'));
-    this.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('acik-menu')) { ayarla(false); dugme.focus(); } });
+    // Dinleyici belgede: menü dokunarak açıldığında da Esc çalışır.
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('acik-menu')) { ayarla(false); dugme.focus(); } });
     menu.addEventListener('click', (e) => e.target.closest('a') && ayarla(false));
     matchMedia('(min-width: 1024px)').addEventListener('change', (e) => e.matches && ayarla(false));
     const isaretle = () => this.querySelectorAll('[data-dil]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.dil === aktifDil()));
